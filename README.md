@@ -18,6 +18,11 @@ Projeto Integrado – Engenharia de Software – UNIFEOB (4º trimestre 2026).
 pip install -r requirements.txt
 streamlit run app.py
 ```
+## Agenda de teste
+O painel abre com `data/agenda_exemplo.csv` (Clínica Vida Plena, Salão Bela Vista e Consultório Sorriso, jun–out 2026).
+Para testar o envio de outra agenda, carregue `data/agenda_teste.csv` em **Outro CSV**, na barra lateral: 1.491 agendamentos da Barbearia Estilo e da Clínica Fisio Movimento (set–out 2026). Para voltar aos dados de exemplo, remova o arquivo.
+Colunas obrigatórias: `data, hora, estabelecimento, servico, profissional, status, valor, duracao_min` (status: Realizado, Falta ou Cancelado). Todos os dados são fictícios.
+
 ## Testes
 ```bash
 pytest
