@@ -1,0 +1,1492 @@
+data,hora,estabelecimento,servico,profissional,status,valor,duracao_min
+2026-09-01,9,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-01,9,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-01,12,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-01,13,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-01,13,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-01,14,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-01,15,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-01,16,Barbearia Estilo,Barba,Marcelo,Falta,0,25
+2026-09-01,17,Barbearia Estilo,Pigmentação,Marcelo,Falta,0,40
+2026-09-01,8,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-01,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-01,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-01,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-01,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-01,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-01,10,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-01,10,Clínica Fisio Movimento,RPG,Ft. Camila,Falta,0,60
+2026-09-01,11,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-01,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-01,11,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-01,12,Clínica Fisio Movimento,Pilates,Dr. Felipe,Falta,0,50
+2026-09-01,12,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-01,13,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Cancelado,0,50
+2026-09-01,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-01,14,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-01,14,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-01,15,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-01,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Cancelado,0,50
+2026-09-01,15,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-01,16,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-01,16,Clínica Fisio Movimento,RPG,Ft. Camila,Falta,0,60
+2026-09-01,17,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-01,17,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-02,8,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-02,9,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-02,10,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-02,11,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-02,12,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-02,13,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-02,15,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-02,15,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-02,16,Barbearia Estilo,Corte masculino,Diego,Cancelado,0,30
+2026-09-02,17,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-02,8,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-02,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-02,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-02,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-02,10,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-02,10,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-02,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-02,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-02,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-02,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-02,14,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-02,15,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-02,16,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-02,17,Clínica Fisio Movimento,Pilates,Dra. Juliana,Falta,0,50
+2026-09-03,8,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-03,9,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-03,9,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-03,10,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-03,10,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-03,11,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-03,12,Barbearia Estilo,Corte e barba,Diego,Falta,0,50
+2026-09-03,14,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-03,15,Barbearia Estilo,Barba,Diego,Falta,0,25
+2026-09-03,16,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-03,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Falta,0,50
+2026-09-03,8,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-03,9,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-03,9,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-03,9,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-03,10,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-03,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Falta,0,50
+2026-09-03,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-03,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-03,13,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-03,14,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-03,14,Clínica Fisio Movimento,Pilates,Dr. Felipe,Cancelado,0,50
+2026-09-03,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-03,15,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Falta,0,50
+2026-09-03,16,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-03,16,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-03,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-03,17,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-03,17,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-04,9,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-04,9,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-04,10,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-04,10,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-04,11,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-04,11,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-04,13,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-04,14,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-04,15,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-04,15,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-04,16,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-04,16,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-04,17,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-04,8,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-04,8,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-04,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-04,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-04,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-04,10,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-04,11,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-04,11,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-04,13,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-04,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-04,15,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-04,15,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-04,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-04,16,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-04,16,Clínica Fisio Movimento,RPG,Dr. Felipe,Cancelado,0,60
+2026-09-04,16,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-04,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-04,17,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-04,17,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-05,8,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-05,9,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-05,9,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-05,10,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-05,10,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-05,11,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-05,11,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-05,12,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-05,12,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-05,13,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-05,13,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-05,14,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-05,14,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-05,15,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-05,15,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-05,16,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-05,16,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-05,17,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-05,17,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-05,9,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-05,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-05,11,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-05,16,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-07,9,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-07,14,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-07,15,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-07,17,Barbearia Estilo,Barba,Marcelo,Falta,0,25
+2026-09-07,9,Clínica Fisio Movimento,Pilates,Dr. Felipe,Falta,0,50
+2026-09-07,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-07,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-07,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-07,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-07,11,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-07,11,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-07,11,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-07,12,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-07,12,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-07,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-07,13,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-07,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-07,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-07,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-07,15,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-07,16,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-07,16,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-07,16,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-08,8,Barbearia Estilo,Corte e barba,Diego,Cancelado,0,50
+2026-09-08,8,Barbearia Estilo,Barba,Marcelo,Falta,0,25
+2026-09-08,9,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-08,10,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-08,11,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-08,14,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-08,15,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-08,15,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-08,16,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-08,16,Barbearia Estilo,Corte masculino,Marcelo,Falta,0,30
+2026-09-08,17,Barbearia Estilo,Barba,Diego,Falta,0,25
+2026-09-08,17,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-08,8,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-08,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-08,9,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-08,9,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-08,10,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-08,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-08,10,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-08,11,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-08,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-08,11,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-08,13,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-08,14,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-08,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Cancelado,0,50
+2026-09-08,15,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-08,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-08,16,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-08,16,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-08,17,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-08,17,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-08,17,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-09,8,Barbearia Estilo,Corte masculino,Diego,Cancelado,0,30
+2026-09-09,8,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-09,9,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-09,10,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-09,11,Barbearia Estilo,Corte masculino,Diego,Falta,0,30
+2026-09-09,13,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-09,13,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-09,15,Barbearia Estilo,Barba,Marcelo,Falta,0,25
+2026-09-09,16,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-09,16,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-09,17,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-09,17,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-09,8,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-09,9,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-09,9,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-09,9,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-09,10,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-09,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-09,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-09,11,Clínica Fisio Movimento,RPG,Dra. Juliana,Cancelado,0,60
+2026-09-09,11,Clínica Fisio Movimento,Pilates,Dr. Felipe,Falta,0,50
+2026-09-09,12,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-09,12,Clínica Fisio Movimento,Pilates,Dr. Felipe,Falta,0,50
+2026-09-09,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-09,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Cancelado,0,50
+2026-09-09,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-09,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-09,15,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-09,16,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-09,16,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-09,17,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-09,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-10,9,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-10,9,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-10,10,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-10,10,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-10,11,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-10,11,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-10,12,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-10,12,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-10,16,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-10,16,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-10,17,Barbearia Estilo,Pigmentação,Marcelo,Falta,0,40
+2026-09-10,8,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-10,8,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-10,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-10,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Falta,0,50
+2026-09-10,10,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-10,10,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-10,10,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-10,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-10,11,Clínica Fisio Movimento,Pilates,Ft. Camila,Falta,0,50
+2026-09-10,12,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-10,13,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-10,14,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-10,14,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-10,15,Clínica Fisio Movimento,RPG,Dra. Juliana,Falta,0,60
+2026-09-10,16,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-10,16,Clínica Fisio Movimento,Pilates,Ft. Camila,Cancelado,0,50
+2026-09-11,8,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-11,8,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-11,9,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-11,9,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-11,10,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-11,10,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-11,11,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-11,11,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-11,12,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-11,12,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-11,14,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-11,15,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-11,15,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-11,16,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-11,16,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-11,17,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-11,17,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-11,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-11,8,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-11,9,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-11,10,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-11,10,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-11,10,Clínica Fisio Movimento,RPG,Ft. Camila,Falta,0,60
+2026-09-11,11,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-11,11,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-11,11,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Falta,0,50
+2026-09-11,12,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-11,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-11,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Falta,0,50
+2026-09-11,15,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-11,15,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-11,16,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-11,17,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-11,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-12,8,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-12,8,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-12,9,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-12,9,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-12,10,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-12,10,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-12,11,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-12,11,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-12,13,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-12,13,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-12,14,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-12,14,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-12,15,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-12,15,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-12,16,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-12,16,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-12,17,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-12,17,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-12,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-12,10,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-12,11,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-12,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-12,12,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-12,13,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-12,13,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-12,16,Clínica Fisio Movimento,Pilates,Ft. Camila,Falta,0,50
+2026-09-14,8,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-14,11,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-14,15,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-14,8,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-14,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Falta,0,50
+2026-09-14,8,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-14,9,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-14,9,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-14,10,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-14,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-14,10,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-14,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-14,11,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-14,11,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-14,12,Clínica Fisio Movimento,RPG,Dr. Felipe,Cancelado,0,60
+2026-09-14,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-14,14,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-14,14,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-14,15,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-14,15,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-14,16,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-14,17,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-15,8,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-15,9,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-15,14,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-15,15,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-15,16,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-15,17,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-15,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-15,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-15,8,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-15,9,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-15,9,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-15,10,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-15,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Falta,0,50
+2026-09-15,10,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Cancelado,0,50
+2026-09-15,11,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-15,11,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-15,12,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-15,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Cancelado,0,50
+2026-09-15,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-15,14,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-15,14,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-15,14,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-15,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-15,15,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-15,15,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-15,16,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-15,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-15,16,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-15,17,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-15,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-16,8,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-16,9,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-16,9,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-16,10,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-16,10,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-16,11,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-16,11,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-16,12,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-16,15,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-16,16,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-16,17,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-16,8,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-16,8,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-16,9,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-16,9,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-16,10,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-16,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-16,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-16,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Falta,0,50
+2026-09-16,11,Clínica Fisio Movimento,Pilates,Dr. Felipe,Falta,0,50
+2026-09-16,11,Clínica Fisio Movimento,RPG,Ft. Camila,Falta,0,60
+2026-09-16,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-16,14,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-16,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-16,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-16,15,Clínica Fisio Movimento,Pilates,Ft. Camila,Falta,0,50
+2026-09-16,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Cancelado,0,50
+2026-09-16,16,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-16,17,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-16,17,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-17,9,Barbearia Estilo,Corte masculino,Marcelo,Falta,0,30
+2026-09-17,10,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-17,10,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-17,11,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-17,11,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-17,13,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-17,13,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-17,15,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-17,16,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-17,16,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-17,17,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-17,8,Clínica Fisio Movimento,RPG,Dr. Felipe,Falta,0,60
+2026-09-17,8,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-17,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Falta,0,50
+2026-09-17,9,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-17,10,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-17,10,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-17,10,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-17,11,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-17,11,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-17,11,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-17,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-17,14,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-17,14,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-17,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-17,15,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-17,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-17,16,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-17,16,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-17,17,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-17,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-18,8,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-18,8,Barbearia Estilo,Pigmentação,Marcelo,Falta,0,40
+2026-09-18,9,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-18,9,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-18,10,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-18,10,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-18,11,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-18,11,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-18,12,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-18,12,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-18,14,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-18,14,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-18,15,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-18,15,Barbearia Estilo,Pigmentação,Marcelo,Cancelado,0,40
+2026-09-18,16,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-18,16,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-18,17,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-18,8,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-18,8,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-18,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-18,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-18,9,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-18,10,Clínica Fisio Movimento,Pilates,Dra. Juliana,Cancelado,0,50
+2026-09-18,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-18,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Cancelado,0,50
+2026-09-18,11,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-18,11,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-18,14,Clínica Fisio Movimento,RPG,Dra. Juliana,Cancelado,0,60
+2026-09-18,14,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-18,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-18,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-18,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-18,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-18,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-18,16,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-18,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-18,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-18,17,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-19,8,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-19,9,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-19,9,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-19,10,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-19,10,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-19,11,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-19,11,Barbearia Estilo,Pigmentação,Marcelo,Falta,0,40
+2026-09-19,12,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-19,12,Barbearia Estilo,Corte e barba,Marcelo,Falta,0,50
+2026-09-19,14,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-19,14,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-19,15,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-19,15,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-19,16,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-19,16,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-19,17,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-19,17,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-19,9,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-19,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-19,11,Clínica Fisio Movimento,Pilates,Ft. Camila,Falta,0,50
+2026-09-19,13,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-19,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Falta,0,50
+2026-09-19,16,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-19,17,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-21,8,Barbearia Estilo,Pigmentação,Marcelo,Falta,0,40
+2026-09-21,11,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-21,13,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-21,16,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-21,8,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-21,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-21,8,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-21,9,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-21,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-21,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-21,10,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-21,10,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-21,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Cancelado,0,50
+2026-09-21,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-21,11,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-21,13,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-21,13,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-21,13,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-21,14,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-21,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-21,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-21,15,Clínica Fisio Movimento,Pilates,Ft. Camila,Falta,0,50
+2026-09-21,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-21,16,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-21,16,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-21,17,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-21,17,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-21,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-22,8,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-22,9,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-22,10,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-22,10,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-22,11,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-22,11,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-22,13,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-22,15,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-22,16,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-22,16,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-22,17,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-22,9,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-22,9,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-22,9,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-22,10,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-22,10,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-22,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-22,11,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-22,11,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-22,13,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-22,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-22,14,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-22,14,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-22,14,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-22,15,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-22,15,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-22,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-22,16,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-22,16,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-22,17,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-22,17,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-23,8,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-23,10,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-23,10,Barbearia Estilo,Corte masculino,Marcelo,Falta,0,30
+2026-09-23,11,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-23,11,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-23,12,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-23,13,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-23,15,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-23,16,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-23,16,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-23,17,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-23,8,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-23,8,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-23,8,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-23,9,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-23,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-23,10,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-23,10,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-23,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-23,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-23,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-23,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-23,15,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-23,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-23,16,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-23,16,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-23,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-23,17,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-24,8,Barbearia Estilo,Corte masculino,Diego,Falta,0,30
+2026-09-24,8,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-24,9,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-24,10,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-24,10,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-24,11,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-24,11,Barbearia Estilo,Corte masculino,Marcelo,Cancelado,0,30
+2026-09-24,13,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-24,14,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-24,14,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-24,15,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-24,16,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-24,17,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-24,17,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-24,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Falta,0,50
+2026-09-24,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-24,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-24,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-24,10,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-24,11,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-24,11,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-24,12,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-24,13,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-24,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-24,15,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-24,15,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-24,15,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-24,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-24,16,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-24,17,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-25,9,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-25,9,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-25,10,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-25,10,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-25,11,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-25,11,Barbearia Estilo,Corte e barba,Marcelo,Cancelado,0,50
+2026-09-25,12,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-25,12,Barbearia Estilo,Pigmentação,Marcelo,Cancelado,0,40
+2026-09-25,13,Barbearia Estilo,Corte e barba,Marcelo,Falta,0,50
+2026-09-25,14,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-25,14,Barbearia Estilo,Corte e barba,Marcelo,Falta,0,50
+2026-09-25,15,Barbearia Estilo,Pigmentação,Marcelo,Falta,0,40
+2026-09-25,16,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-25,16,Barbearia Estilo,Pigmentação,Marcelo,Falta,0,40
+2026-09-25,17,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-25,8,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Cancelado,0,50
+2026-09-25,9,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-25,9,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-25,10,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-25,10,Clínica Fisio Movimento,Pilates,Ft. Camila,Falta,0,50
+2026-09-25,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-25,11,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-25,12,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-25,12,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-25,13,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-25,14,Clínica Fisio Movimento,RPG,Dr. Felipe,Cancelado,0,60
+2026-09-25,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-25,16,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-26,8,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-26,8,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-26,9,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-26,9,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-26,10,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-26,10,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-26,11,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-26,11,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-26,13,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-26,13,Barbearia Estilo,Barba,Marcelo,Falta,0,25
+2026-09-26,14,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-26,14,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-26,15,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-26,15,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-26,16,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-26,16,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-09-26,17,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-26,17,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-26,8,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-26,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-26,9,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-26,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-26,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-26,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-26,14,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-26,15,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-28,9,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-28,10,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-28,8,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Falta,0,50
+2026-09-28,8,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-28,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-28,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Falta,0,50
+2026-09-28,9,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-28,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-28,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-28,10,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-28,11,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-28,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-28,11,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-28,13,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-28,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-28,14,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-09-28,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-28,15,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-28,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Cancelado,0,50
+2026-09-28,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-28,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Cancelado,0,50
+2026-09-29,8,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-29,9,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-29,9,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-29,11,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-29,11,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-09-29,13,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-29,14,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-29,15,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-09-29,16,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-29,17,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-09-29,8,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-09-29,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-29,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Cancelado,0,50
+2026-09-29,9,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-29,9,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-29,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Falta,0,50
+2026-09-29,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-29,10,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-29,11,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-29,11,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Falta,0,50
+2026-09-29,12,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-29,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-29,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-29,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-29,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Cancelado,0,50
+2026-09-29,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Falta,0,50
+2026-09-29,15,Clínica Fisio Movimento,RPG,Dra. Juliana,Cancelado,0,60
+2026-09-29,15,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-09-29,15,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-09-29,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-29,16,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-29,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-29,17,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Cancelado,0,50
+2026-09-29,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-30,8,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-09-30,8,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-09-30,10,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-09-30,10,Barbearia Estilo,Barba,Marcelo,Cancelado,0,25
+2026-09-30,12,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-09-30,14,Barbearia Estilo,Barba,Diego,Cancelado,0,25
+2026-09-30,8,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-30,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-30,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-30,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-09-30,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-30,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-30,11,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-09-30,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-30,11,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-30,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Falta,0,50
+2026-09-30,13,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-09-30,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-30,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-09-30,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-09-30,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-09-30,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-09-30,16,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Falta,0,50
+2026-09-30,16,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-09-30,17,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-01,8,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-01,8,Barbearia Estilo,Corte e barba,Marcelo,Cancelado,0,50
+2026-10-01,9,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-01,10,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-01,10,Barbearia Estilo,Corte e barba,Marcelo,Cancelado,0,50
+2026-10-01,11,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-01,14,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-01,17,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-01,8,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-01,9,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-01,9,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-01,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-01,10,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-01,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-01,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-01,11,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-01,11,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-01,12,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-01,13,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-01,14,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-01,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-01,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-01,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-01,15,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-01,15,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-01,16,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-01,16,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-01,17,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-01,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-02,8,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-02,9,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-02,9,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-02,10,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-02,10,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-02,11,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-02,11,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-02,12,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-02,12,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-02,14,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-02,14,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-02,15,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-02,15,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-02,16,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-02,16,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-02,17,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-02,17,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-02,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-02,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-02,9,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-02,9,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-02,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-02,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-02,10,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-02,11,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-02,11,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-02,11,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-02,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Cancelado,0,50
+2026-10-02,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-02,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-02,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-02,16,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-02,16,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-02,17,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-02,17,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-02,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-03,8,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-03,8,Barbearia Estilo,Corte e barba,Marcelo,Cancelado,0,50
+2026-10-03,9,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-03,9,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-03,10,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-03,10,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-03,11,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-03,11,Barbearia Estilo,Barba,Marcelo,Falta,0,25
+2026-10-03,12,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-03,13,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-03,14,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-03,14,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-03,15,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-03,15,Barbearia Estilo,Corte masculino,Marcelo,Cancelado,0,30
+2026-10-03,16,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-03,16,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-03,17,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-03,17,Barbearia Estilo,Barba,Marcelo,Cancelado,0,25
+2026-10-03,9,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-03,12,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-03,13,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-05,8,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-05,11,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-05,14,Barbearia Estilo,Pigmentação,Diego,Falta,0,40
+2026-10-05,8,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-05,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-05,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Falta,0,50
+2026-10-05,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-05,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-05,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Falta,0,50
+2026-10-05,10,Clínica Fisio Movimento,RPG,Dra. Juliana,Cancelado,0,60
+2026-10-05,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-05,10,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-05,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-05,11,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-05,11,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-05,13,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-05,13,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-05,13,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-05,14,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-05,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-05,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-05,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-05,16,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-05,16,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-05,17,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-05,17,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-05,17,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-06,10,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-06,12,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-06,14,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-06,16,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-06,16,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-06,17,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-06,8,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-06,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-06,9,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-06,9,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-06,10,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-06,10,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-06,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-06,11,Clínica Fisio Movimento,RPG,Dra. Juliana,Falta,0,60
+2026-10-06,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-06,14,Clínica Fisio Movimento,RPG,Dra. Juliana,Cancelado,0,60
+2026-10-06,14,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-06,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-06,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-06,15,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-06,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-06,16,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-06,16,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-06,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-06,17,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-06,17,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-07,8,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-07,9,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-07,9,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-07,10,Barbearia Estilo,Pigmentação,Diego,Falta,0,40
+2026-10-07,10,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-07,12,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-07,13,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-07,13,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-07,14,Barbearia Estilo,Barba,Marcelo,Falta,0,25
+2026-10-07,15,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-07,17,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-07,17,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-07,8,Clínica Fisio Movimento,RPG,Dr. Felipe,Falta,0,60
+2026-10-07,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-07,9,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-07,10,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-07,10,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-07,11,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-07,11,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-07,13,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-07,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-07,14,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-07,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-07,15,Clínica Fisio Movimento,Pilates,Dr. Felipe,Cancelado,0,50
+2026-10-07,15,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-07,16,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-07,16,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-07,17,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-08,8,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-08,9,Barbearia Estilo,Corte masculino,Diego,Falta,0,30
+2026-10-08,10,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-08,11,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-08,13,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-08,15,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-08,16,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-08,16,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-08,17,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-08,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-08,9,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-08,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Falta,0,50
+2026-10-08,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-08,10,Clínica Fisio Movimento,Pilates,Ft. Camila,Falta,0,50
+2026-10-08,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-08,11,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-08,12,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-08,13,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-08,13,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-08,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-08,14,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-08,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-08,16,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-08,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-08,17,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-08,17,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-09,8,Barbearia Estilo,Corte e barba,Diego,Falta,0,50
+2026-10-09,8,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-09,9,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-09,9,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-09,10,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-09,10,Barbearia Estilo,Pigmentação,Marcelo,Cancelado,0,40
+2026-10-09,11,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-09,11,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-09,13,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-09,14,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-09,14,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-09,15,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-09,15,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-09,16,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-09,16,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-09,17,Barbearia Estilo,Corte e barba,Diego,Falta,0,50
+2026-10-09,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-09,9,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-09,10,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-09,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-09,11,Clínica Fisio Movimento,RPG,Dra. Juliana,Falta,0,60
+2026-10-09,11,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-09,12,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-09,13,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-09,14,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-09,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-09,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-09,15,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-09,16,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-09,17,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-10,8,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-10,8,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-10,9,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-10,9,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-10,10,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-10,10,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-10,11,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-10,11,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-10,12,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-10,13,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-10,13,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-10,14,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-10,14,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-10,15,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-10,15,Barbearia Estilo,Corte e barba,Marcelo,Falta,0,50
+2026-10-10,16,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-10,16,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-10,17,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-10,17,Barbearia Estilo,Corte e barba,Marcelo,Falta,0,50
+2026-10-10,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-10,9,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-10,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-10,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-10,14,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-10,15,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-10,16,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-12,11,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-12,11,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-12,12,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-12,15,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-12,16,Barbearia Estilo,Corte e barba,Diego,Falta,0,50
+2026-10-12,8,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-12,8,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-12,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-12,9,Clínica Fisio Movimento,RPG,Dr. Felipe,Falta,0,60
+2026-10-12,9,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-12,10,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-12,10,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-12,10,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-12,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-12,11,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-12,11,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-12,12,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-12,12,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-12,12,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-12,14,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-12,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Falta,0,50
+2026-10-12,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-12,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-12,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-12,16,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-12,17,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-12,17,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-12,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-13,9,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-13,9,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-13,10,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-13,11,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-13,14,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-13,15,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-13,16,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-13,16,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-13,17,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-13,8,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-13,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-13,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-13,10,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-13,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-13,11,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-13,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-13,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-13,13,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-13,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-13,14,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-13,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Cancelado,0,50
+2026-10-13,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-13,15,Clínica Fisio Movimento,RPG,Dr. Felipe,Cancelado,0,60
+2026-10-13,15,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-13,16,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-13,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-13,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-13,17,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-13,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Falta,0,50
+2026-10-14,8,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-14,9,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-14,9,Barbearia Estilo,Corte e barba,Marcelo,Falta,0,50
+2026-10-14,10,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-14,10,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-14,11,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-14,11,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-14,14,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-14,14,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-14,16,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-14,16,Barbearia Estilo,Corte e barba,Marcelo,Falta,0,50
+2026-10-14,17,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-14,17,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-14,8,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-14,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-14,8,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-14,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-14,9,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-14,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-14,10,Clínica Fisio Movimento,RPG,Dr. Felipe,Cancelado,0,60
+2026-10-14,10,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Cancelado,0,50
+2026-10-14,11,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-14,11,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-14,11,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-14,12,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-14,14,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-14,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-14,15,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-14,15,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-14,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Cancelado,0,50
+2026-10-14,16,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-14,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-15,8,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-15,8,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-15,9,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-15,9,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-15,10,Barbearia Estilo,Corte e barba,Marcelo,Falta,0,50
+2026-10-15,11,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-15,14,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-15,14,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-15,15,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-15,15,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-15,16,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-15,16,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-15,17,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-15,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-15,9,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-15,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-15,10,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-15,10,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-15,11,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-15,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Cancelado,0,50
+2026-10-15,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-15,12,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-15,12,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-15,13,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-15,14,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-15,14,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-15,14,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-15,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-15,15,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-15,16,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-15,16,Clínica Fisio Movimento,RPG,Ft. Camila,Cancelado,0,60
+2026-10-15,17,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Cancelado,0,50
+2026-10-15,17,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-16,8,Barbearia Estilo,Pigmentação,Marcelo,Falta,0,40
+2026-10-16,9,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-16,9,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-16,10,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-16,10,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-16,11,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-16,11,Barbearia Estilo,Barba,Marcelo,Falta,0,25
+2026-10-16,12,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-16,12,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-16,13,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-16,14,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-16,14,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-16,15,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-16,15,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-16,16,Barbearia Estilo,Pigmentação,Diego,Falta,0,40
+2026-10-16,16,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-16,17,Barbearia Estilo,Corte e barba,Diego,Falta,0,50
+2026-10-16,9,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-16,9,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-16,10,Clínica Fisio Movimento,RPG,Dra. Juliana,Falta,0,60
+2026-10-16,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-16,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-16,11,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-16,11,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-16,12,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-16,14,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-16,14,Clínica Fisio Movimento,Pilates,Dr. Felipe,Falta,0,50
+2026-10-16,15,Clínica Fisio Movimento,Pilates,Dra. Juliana,Cancelado,0,50
+2026-10-16,16,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-16,16,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-16,16,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-16,17,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-17,8,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-17,8,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-17,9,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-17,9,Barbearia Estilo,Corte e barba,Marcelo,Cancelado,0,50
+2026-10-17,10,Barbearia Estilo,Corte e barba,Diego,Cancelado,0,50
+2026-10-17,10,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-17,11,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-17,11,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-17,13,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-17,14,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-17,14,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-17,15,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-17,15,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-17,16,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-17,16,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-17,17,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-17,17,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-17,10,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-17,10,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-17,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-17,11,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-17,12,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-17,16,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-17,17,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-19,9,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-19,10,Barbearia Estilo,Pigmentação,Diego,Cancelado,0,40
+2026-10-19,11,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-19,17,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-19,17,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-19,8,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Falta,0,50
+2026-10-19,9,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-19,9,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-19,9,Clínica Fisio Movimento,Pilates,Ft. Camila,Falta,0,50
+2026-10-19,10,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-19,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-19,10,Clínica Fisio Movimento,Pilates,Ft. Camila,Falta,0,50
+2026-10-19,11,Clínica Fisio Movimento,RPG,Dra. Juliana,Falta,0,60
+2026-10-19,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Cancelado,0,50
+2026-10-19,11,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-19,12,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-19,13,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-19,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-19,14,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-19,14,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-19,14,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-19,15,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-19,15,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-19,16,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-19,16,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-19,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-19,17,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-19,17,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-20,10,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-20,11,Barbearia Estilo,Pigmentação,Marcelo,Falta,0,40
+2026-10-20,13,Barbearia Estilo,Corte e barba,Diego,Falta,0,50
+2026-10-20,13,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-20,14,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-20,14,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-20,15,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-20,16,Barbearia Estilo,Corte e barba,Diego,Cancelado,0,50
+2026-10-20,16,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-20,17,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-20,8,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-20,8,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-20,9,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-20,9,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-20,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-20,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-20,10,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-20,11,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-20,11,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-20,11,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-20,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-20,14,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-20,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-20,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Falta,0,50
+2026-10-20,16,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-20,16,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-20,16,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-20,17,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-20,17,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-20,17,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-21,8,Barbearia Estilo,Barba,Diego,Cancelado,0,25
+2026-10-21,9,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-21,10,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-21,10,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-21,12,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-21,13,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-21,15,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-21,16,Barbearia Estilo,Corte e barba,Diego,Cancelado,0,50
+2026-10-21,16,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-21,17,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-21,8,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-21,8,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-21,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-21,10,Clínica Fisio Movimento,RPG,Dr. Felipe,Falta,0,60
+2026-10-21,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-21,11,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-21,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Cancelado,0,50
+2026-10-21,14,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-21,14,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-21,14,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Cancelado,0,50
+2026-10-21,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-21,15,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-21,15,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-21,16,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-21,16,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-21,16,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-21,17,Clínica Fisio Movimento,Pilates,Dr. Felipe,Falta,0,50
+2026-10-21,17,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-22,8,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-22,9,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-22,10,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-22,11,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-22,11,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-22,12,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-22,13,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-22,14,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-22,16,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-22,17,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-22,17,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-22,8,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-22,10,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-22,10,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-22,10,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-22,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-22,11,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-22,12,Clínica Fisio Movimento,Pilates,Ft. Camila,Cancelado,0,50
+2026-10-22,15,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-22,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-22,16,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-22,16,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-23,8,Barbearia Estilo,Pigmentação,Diego,Cancelado,0,40
+2026-10-23,8,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-23,9,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-23,9,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-23,10,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-23,10,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-23,11,Barbearia Estilo,Corte e barba,Diego,Cancelado,0,50
+2026-10-23,11,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-23,12,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-23,14,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-23,14,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-23,15,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-23,16,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-23,16,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-23,17,Barbearia Estilo,Pigmentação,Diego,Falta,0,40
+2026-10-23,17,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-23,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-23,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-23,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-23,10,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-23,10,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-23,11,Clínica Fisio Movimento,Pilates,Dra. Juliana,Cancelado,0,50
+2026-10-23,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-23,11,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-23,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Falta,0,50
+2026-10-23,14,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-23,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-23,15,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-23,16,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-23,16,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-23,17,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-24,8,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-24,8,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-24,9,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-24,9,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-24,10,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-24,10,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-24,11,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-24,11,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-24,12,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-24,12,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-24,14,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-24,14,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-24,15,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-24,15,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-24,16,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-24,16,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-24,17,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-24,17,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-24,12,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-24,13,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-24,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-24,17,Clínica Fisio Movimento,RPG,Ft. Camila,Cancelado,0,60
+2026-10-26,9,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-26,17,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-26,8,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-26,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-26,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-26,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-26,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Falta,0,50
+2026-10-26,9,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-26,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-26,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-26,10,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-26,11,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-26,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-26,11,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-26,13,Clínica Fisio Movimento,Pilates,Dra. Juliana,Cancelado,0,50
+2026-10-26,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-26,13,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-26,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-26,14,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-26,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-26,15,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-26,15,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-26,16,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Falta,0,50
+2026-10-26,16,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-26,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-26,17,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-27,8,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-27,9,Barbearia Estilo,Corte masculino,Diego,Cancelado,0,30
+2026-10-27,10,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-27,12,Barbearia Estilo,Corte masculino,Marcelo,Falta,0,30
+2026-10-27,14,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-27,14,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-27,16,Barbearia Estilo,Pigmentação,Marcelo,Falta,0,40
+2026-10-27,17,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-27,8,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-27,9,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-27,9,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Cancelado,0,50
+2026-10-27,10,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-27,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-27,10,Clínica Fisio Movimento,RPG,Ft. Camila,Falta,0,60
+2026-10-27,11,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-27,12,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-27,12,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-27,13,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Falta,0,50
+2026-10-27,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Cancelado,0,50
+2026-10-27,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-27,14,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-27,14,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-27,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-27,15,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-27,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-27,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-27,16,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-27,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-28,10,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-28,11,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-28,11,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-28,16,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-28,17,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-28,17,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-28,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-28,8,Clínica Fisio Movimento,Pilates,Dr. Felipe,Falta,0,50
+2026-10-28,9,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-28,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-28,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-28,10,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-28,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-28,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-28,11,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-28,12,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-28,13,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-28,14,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-28,16,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-28,16,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-28,16,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-29,8,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-29,9,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-29,9,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-29,10,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-29,11,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-29,12,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-29,13,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-29,14,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-29,15,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-29,17,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-29,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-29,8,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Cancelado,0,50
+2026-10-29,9,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Realizado,150,50
+2026-10-29,9,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-29,9,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-29,10,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-29,10,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-29,10,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-29,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-29,11,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-29,12,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-29,13,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-29,13,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-29,14,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-29,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dra. Juliana,Falta,0,50
+2026-10-29,15,Clínica Fisio Movimento,Pilates,Ft. Camila,Cancelado,0,50
+2026-10-29,16,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Cancelado,0,50
+2026-10-29,16,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-29,16,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Realizado,110,50
+2026-10-29,17,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-29,17,Clínica Fisio Movimento,Sessão de fisioterapia,Dr. Felipe,Realizado,110,50
+2026-10-29,17,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-30,8,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-30,9,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-30,9,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-30,10,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-30,10,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-30,11,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-30,11,Barbearia Estilo,Corte e barba,Marcelo,Realizado,70,50
+2026-10-30,12,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-30,12,Barbearia Estilo,Barba,Marcelo,Cancelado,0,25
+2026-10-30,14,Barbearia Estilo,Corte e barba,Marcelo,Cancelado,0,50
+2026-10-30,15,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-30,16,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-30,16,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-30,17,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-30,17,Barbearia Estilo,Barba,Marcelo,Cancelado,0,25
+2026-10-30,8,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-30,9,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-30,9,Clínica Fisio Movimento,Pilates,Dr. Felipe,Realizado,90,50
+2026-10-30,10,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-30,10,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-30,10,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-30,11,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-30,11,Clínica Fisio Movimento,RPG,Dr. Felipe,Realizado,130,60
+2026-10-30,11,Clínica Fisio Movimento,Avaliação fisioterapêutica,Ft. Camila,Realizado,150,50
+2026-10-30,13,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-30,14,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-30,14,Clínica Fisio Movimento,RPG,Ft. Camila,Falta,0,60
+2026-10-30,15,Clínica Fisio Movimento,RPG,Dra. Juliana,Realizado,130,60
+2026-10-30,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Cancelado,0,50
+2026-10-30,15,Clínica Fisio Movimento,Sessão de fisioterapia,Ft. Camila,Falta,0,50
+2026-10-30,16,Clínica Fisio Movimento,Pilates,Dra. Juliana,Realizado,90,50
+2026-10-30,16,Clínica Fisio Movimento,RPG,Ft. Camila,Realizado,130,60
+2026-10-30,17,Clínica Fisio Movimento,Pilates,Ft. Camila,Realizado,90,50
+2026-10-31,8,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-31,9,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-31,9,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-31,10,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-31,10,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-31,11,Barbearia Estilo,Barba,Diego,Realizado,35,25
+2026-10-31,11,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-31,12,Barbearia Estilo,Pigmentação,Marcelo,Falta,0,40
+2026-10-31,13,Barbearia Estilo,Corte e barba,Diego,Realizado,70,50
+2026-10-31,13,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-31,14,Barbearia Estilo,Corte masculino,Diego,Realizado,45,30
+2026-10-31,14,Barbearia Estilo,Corte masculino,Marcelo,Realizado,45,30
+2026-10-31,15,Barbearia Estilo,Pigmentação,Diego,Realizado,60,40
+2026-10-31,15,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-31,16,Barbearia Estilo,Corte e barba,Diego,Falta,0,50
+2026-10-31,16,Barbearia Estilo,Barba,Marcelo,Realizado,35,25
+2026-10-31,17,Barbearia Estilo,Barba,Diego,Falta,0,25
+2026-10-31,17,Barbearia Estilo,Pigmentação,Marcelo,Realizado,60,40
+2026-10-31,8,Clínica Fisio Movimento,Sessão de fisioterapia,Dra. Juliana,Realizado,110,50
+2026-10-31,11,Clínica Fisio Movimento,Pilates,Dr. Felipe,Falta,0,50
+2026-10-31,14,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
+2026-10-31,15,Clínica Fisio Movimento,Avaliação fisioterapêutica,Dr. Felipe,Realizado,150,50
