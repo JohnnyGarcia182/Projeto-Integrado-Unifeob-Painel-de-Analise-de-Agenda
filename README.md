@@ -1,5 +1,8 @@
 # Painel de Análise de Agenda
 
+Aluno: Johnny Albert Garcia
+RA: 1012020100200
+
 Painel em Python para analisar a agenda de negócios de atendimento (clínicas, salões e consultórios): movimento por dia e hora, horários vazios e de pico, faltas e receita.
 Projeto Integrado – Engenharia de Software – UNIFEOB (4º trimestre 2026).
 
